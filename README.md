@@ -55,12 +55,12 @@ A programming language, and everything you need to build with it. Each layer is 
 <!-- activity:start -->
 | Repository | Latest change | Date |
 |---|---|---|
-| [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [The front page opens on a scene and a game, because the showcase was below the…](https://github.com/andrecorugda/star-burxt/commit/83185faff7fffdb0a8890ada72ca16063606250c) | 2026-12-23 |
-| [**bmx**](https://github.com/andrecorugda/bmx) | [The front page opens on a scene and a game, because a reference page does not…](https://github.com/andrecorugda/bmx/commit/407f75c5dc8205ad02ba5523177a2c225aec827b) | 2026-12-23 |
-| [**burxt**](https://github.com/andrecorugda/burxt) | [The front page opens on a scene and a game, because a paragraph does not catch…](https://github.com/andrecorugda/burxt/commit/84d6e40ef4c93ea853e3cb3d2626330e6f01814c) | 2026-12-23 |
+| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [CI checks out with actions/checkout v7, which runs on Node 24](https://github.com/andrecorugda/comet-code-playground/commit/c46cc8298213046985564bb847a1a0a38d5db46b) | 2026-12-26 |
+| [**bmx**](https://github.com/andrecorugda/bmx) | [The star links point at star 0.4.0's own guides, now that they exist](https://github.com/andrecorugda/bmx/commit/f8a993d01794d57de0fac4810542304d6e847024) | 2026-12-26 |
+| [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [0.4.0: star uses any CSS or UI library, because a framework that refuses the…](https://github.com/andrecorugda/star-burxt/commit/6cdd7cff113873eadc458b988d48e887fed54b7a) | 2026-12-26 |
+| [**burxt**](https://github.com/andrecorugda/burxt) | [The Apple Silicon release build asks for macos-15, because macos-14 was retired…](https://github.com/andrecorugda/burxt/commit/3abf251a4016134967cff140b16de9d389762e56) | 2026-12-26 |
 | [**ai-openrouter-gateway**](https://github.com/andrecorugda/ai-openrouter-gateway) | [chore(deps): bump actions/checkout (#4)](https://github.com/andrecorugda/ai-openrouter-gateway/commit/395922bad2fd950f34e7a2adbb151d161bc06829) | 2026-11-07 |
 | [**synapse-app-builder**](https://github.com/andrecorugda/synapse-app-builder) | [chore(deps-dev): update pragmarx/google2fa requirement (#112)](https://github.com/andrecorugda/synapse-app-builder/commit/c1e65973f3be3c078d449ff1c192a2515621917c) | 2026-11-07 |
-| [**apexjs**](https://github.com/andrecorugda/apexjs) | [chore(site): migrate domain apexjs.site → apex-js.site (CNAME, canonicals,…](https://github.com/andrecorugda/apexjs/commit/0da7a07248063b47c8b09422b180248ffccc1d4a) | 2026-08-10 |
 <!-- activity:end -->
 
 <sub>Refreshed daily by a GitHub Action.</sub>
