@@ -55,10 +55,10 @@ A programming language, and everything you need to build with it. Each layer is 
 <!-- activity:start -->
 | Repository | Latest change | Date |
 |---|---|---|
-| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [CI checks out with actions/checkout v7, which runs on Node 24](https://github.com/andrecorugda/comet-code-playground/commit/c46cc8298213046985564bb847a1a0a38d5db46b) | 2026-12-26 |
+| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [The sieve check starts from a fresh sample, not from the project the folder…](https://github.com/andrecorugda/comet-code-playground/commit/98a5edd0d02deb006e4ab0b4692322132918a380) | 2026-12-27 |
+| [**burxt**](https://github.com/andrecorugda/burxt) | [1.8.3: the 1.8.2 fix, with a test the suite's own runner can compile](https://github.com/andrecorugda/burxt/commit/878fbdb199938ec2f65ebd1305a1481368768668) | 2026-12-27 |
 | [**bmx**](https://github.com/andrecorugda/bmx) | [The star links point at star 0.4.0's own guides, now that they exist](https://github.com/andrecorugda/bmx/commit/f8a993d01794d57de0fac4810542304d6e847024) | 2026-12-26 |
 | [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [0.4.0: star uses any CSS or UI library, because a framework that refuses the…](https://github.com/andrecorugda/star-burxt/commit/6cdd7cff113873eadc458b988d48e887fed54b7a) | 2026-12-26 |
-| [**burxt**](https://github.com/andrecorugda/burxt) | [The Apple Silicon release build asks for macos-15, because macos-14 was retired…](https://github.com/andrecorugda/burxt/commit/3abf251a4016134967cff140b16de9d389762e56) | 2026-12-26 |
 | [**ai-openrouter-gateway**](https://github.com/andrecorugda/ai-openrouter-gateway) | [chore(deps): bump actions/checkout (#4)](https://github.com/andrecorugda/ai-openrouter-gateway/commit/395922bad2fd950f34e7a2adbb151d161bc06829) | 2026-11-07 |
 | [**synapse-app-builder**](https://github.com/andrecorugda/synapse-app-builder) | [chore(deps-dev): update pragmarx/google2fa requirement (#112)](https://github.com/andrecorugda/synapse-app-builder/commit/c1e65973f3be3c078d449ff1c192a2515621917c) | 2026-11-07 |
 <!-- activity:end -->
