@@ -55,12 +55,12 @@ A programming language, and everything you need to build with it. Each layer is 
 <!-- activity:start -->
 | Repository | Latest change | Date |
 |---|---|---|
-| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [The sieve check starts from a fresh sample, not from the project the folder…](https://github.com/andrecorugda/comet-code-playground/commit/98a5edd0d02deb006e4ab0b4692322132918a380) | 2026-12-27 |
-| [**burxt**](https://github.com/andrecorugda/burxt) | [1.8.3: the 1.8.2 fix, with a test the suite's own runner can compile](https://github.com/andrecorugda/burxt/commit/878fbdb199938ec2f65ebd1305a1481368768668) | 2026-12-27 |
-| [**bmx**](https://github.com/andrecorugda/bmx) | [The star links point at star 0.4.0's own guides, now that they exist](https://github.com/andrecorugda/bmx/commit/f8a993d01794d57de0fac4810542304d6e847024) | 2026-12-26 |
-| [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [0.4.0: star uses any CSS or UI library, because a framework that refuses the…](https://github.com/andrecorugda/star-burxt/commit/6cdd7cff113873eadc458b988d48e887fed54b7a) | 2026-12-26 |
+| [**burxt**](https://github.com/andrecorugda/burxt) | [Install overview: the chooser fits a phone, with the system name as the link](https://github.com/andrecorugda/burxt/commit/f170ac3eb6a387a3ca4a4c3bf24efd1f17970805) | 2026-12-28 |
+| [**bmx**](https://github.com/andrecorugda/bmx) | [Install page: pin the current releases, burxt-0.12.2 and star v0.4.0](https://github.com/andrecorugda/bmx/commit/e7311ec9dbe7a08e30fd7b21e11082a245995595) | 2026-12-28 |
+| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [The operator's report: who visited, what they ran, and how it ended](https://github.com/andrecorugda/comet-code-playground/commit/e8cf6e8ff4bfadfaab807d2edfd35d88659fc9a4) | 2026-12-28 |
+| [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [Site: the playground window turned 32 degrees again, as before](https://github.com/andrecorugda/star-burxt/commit/caac0efb6adacba6b8a7116be5581c17d69ed0be) | 2026-12-27 |
+| [**star-ui**](https://github.com/andrecorugda/star-ui) | [The gallery opens each component at its top, and Back returns to the same place…](https://github.com/andrecorugda/star-ui/commit/1d9bd8c90a1965f42e9d3198acdcc9ec825e3196) | 2026-12-27 |
 | [**ai-openrouter-gateway**](https://github.com/andrecorugda/ai-openrouter-gateway) | [chore(deps): bump actions/checkout (#4)](https://github.com/andrecorugda/ai-openrouter-gateway/commit/395922bad2fd950f34e7a2adbb151d161bc06829) | 2026-11-07 |
-| [**synapse-app-builder**](https://github.com/andrecorugda/synapse-app-builder) | [chore(deps-dev): update pragmarx/google2fa requirement (#112)](https://github.com/andrecorugda/synapse-app-builder/commit/c1e65973f3be3c078d449ff1c192a2515621917c) | 2026-11-07 |
 <!-- activity:end -->
 
 <sub>Refreshed daily by a GitHub Action.</sub>
