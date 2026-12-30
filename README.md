@@ -55,12 +55,12 @@ A programming language, and everything you need to build with it. Each layer is 
 <!-- activity:start -->
 | Repository | Latest change | Date |
 |---|---|---|
-| [**blackhole**](https://github.com/andrecorugda/blackhole) | [FORMAT.md v1, README with numbers a reader can rerun, CI and release](https://github.com/andrecorugda/blackhole/commit/2877df847ddb10d1c4b71b308fc318afc18258c1) | 2026-12-29 |
-| [**burxt**](https://github.com/andrecorugda/burxt) | [1.13.0: comet's page 12% smaller, and Black Hole's decoder still knows no format](https://github.com/andrecorugda/burxt/commit/aa191ea937545f08330c5f365b4567445a277219) | 2026-12-29 |
+| [**blackhole**](https://github.com/andrecorugda/blackhole) | [0.2.0: the C library, pinned to Burxt v1.14.1](https://github.com/andrecorugda/blackhole/commit/8783b1f2b5fbfa70bfe5c1467fdbbf7c1557a810) | 2026-12-29 |
+| [**burxt**](https://github.com/andrecorugda/burxt) | [1.14.1: C can call Burxt, and a library's memory holds flat](https://github.com/andrecorugda/burxt/commit/43d6c4a72abfcdf2e2fb8bedc8da54002fb54bcb) | 2026-12-29 |
+| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [The editor colours a file by its own extension, not by the tab](https://github.com/andrecorugda/comet-code-playground/commit/5ac5f03ff53a78cc3de14ffec6d543785e956fc4) | 2026-12-29 |
 | [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [Landing page: documents fall into a star, and components orbit it as an app](https://github.com/andrecorugda/star-burxt/commit/91ccf4e290c5ddd0074cc1d46deceb7d52b73470) | 2026-12-29 |
-| [**bmx**](https://github.com/andrecorugda/bmx) | [Landing page: a planet of pages and a press that refuses what is broken](https://github.com/andrecorugda/bmx/commit/2465c72839609bd9c93a03a71520721a4530a1fb) | 2026-12-29 |
-| [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [Burxt 1.12.0 in the sandboxes, CI and the deploy guide](https://github.com/andrecorugda/comet-code-playground/commit/ebb01578c9d73b271fcf748c182ab38b8cf84baf) | 2026-12-28 |
-| [**star-ui**](https://github.com/andrecorugda/star-ui) | [The gallery opens each component at its top, and Back returns to the same place…](https://github.com/andrecorugda/star-ui/commit/1d9bd8c90a1965f42e9d3198acdcc9ec825e3196) | 2026-12-27 |
+| [**ai-openrouter-gateway**](https://github.com/andrecorugda/ai-openrouter-gateway) | [chore(deps): bump actions/checkout (#4)](https://github.com/andrecorugda/ai-openrouter-gateway/commit/395922bad2fd950f34e7a2adbb151d161bc06829) | 2026-11-07 |
+| [**synapse-app-builder**](https://github.com/andrecorugda/synapse-app-builder) | [chore(deps-dev): update pragmarx/google2fa requirement (#112)](https://github.com/andrecorugda/synapse-app-builder/commit/c1e65973f3be3c078d449ff1c192a2515621917c) | 2026-11-07 |
 <!-- activity:end -->
 
 <sub>Refreshed daily by a GitHub Action.</sub>
