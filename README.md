@@ -55,8 +55,8 @@ A programming language, and everything you need to build with it. Each layer is 
 <!-- activity:start -->
 | Repository | Latest change | Date |
 |---|---|---|
+| [**burxt**](https://github.com/andrecorugda/burxt) | [README: the trailer](https://github.com/andrecorugda/burxt/commit/95c6fbc56622ebefb111dc1b762a3e2eb6304b55) | 2026-12-31 |
 | [**blackhole**](https://github.com/andrecorugda/blackhole) | [0.3.0: the command-line tool for Windows](https://github.com/andrecorugda/blackhole/commit/c00cb6150e5741f2d394ba765c77149e1d539c8c) | 2026-12-31 |
-| [**burxt**](https://github.com/andrecorugda/burxt) | [1.14.3: Windows reads files as the bytes they hold](https://github.com/andrecorugda/burxt/commit/e2db8ffc649712f63be83ea4f8a114a9b83a4532) | 2026-12-31 |
 | [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [The editor colours a file by its own extension, not by the tab](https://github.com/andrecorugda/comet-code-playground/commit/5ac5f03ff53a78cc3de14ffec6d543785e956fc4) | 2026-12-29 |
 | [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [Landing page: documents fall into a star, and components orbit it as an app](https://github.com/andrecorugda/star-burxt/commit/91ccf4e290c5ddd0074cc1d46deceb7d52b73470) | 2026-12-29 |
 | [**ai-openrouter-gateway**](https://github.com/andrecorugda/ai-openrouter-gateway) | [chore(deps): bump actions/checkout (#4)](https://github.com/andrecorugda/ai-openrouter-gateway/commit/395922bad2fd950f34e7a2adbb151d161bc06829) | 2026-11-07 |
