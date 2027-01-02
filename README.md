@@ -55,10 +55,10 @@ A programming language, and everything you need to build with it. Each layer is 
 <!-- activity:start -->
 | Repository | Latest change | Date |
 |---|---|---|
+| [**burxt-game-engine**](https://github.com/andrecorugda/burxt-game-engine) | [demo/build.sh: the linker from RUST_LLD when it is set](https://github.com/andrecorugda/burxt-game-engine/commit/327d22202810abd89a2bbe20202ed889f3755f3a) | 2027-01-02 |
 | [**burxt**](https://github.com/andrecorugda/burxt) | [README: the trailer](https://github.com/andrecorugda/burxt/commit/95c6fbc56622ebefb111dc1b762a3e2eb6304b55) | 2026-12-31 |
 | [**blackhole**](https://github.com/andrecorugda/blackhole) | [0.3.0: the command-line tool for Windows](https://github.com/andrecorugda/blackhole/commit/c00cb6150e5741f2d394ba765c77149e1d539c8c) | 2026-12-31 |
 | [**comet-code-playground**](https://github.com/andrecorugda/comet-code-playground) | [The editor colours a file by its own extension, not by the tab](https://github.com/andrecorugda/comet-code-playground/commit/5ac5f03ff53a78cc3de14ffec6d543785e956fc4) | 2026-12-29 |
-| [**star-burxt**](https://github.com/andrecorugda/star-burxt) | [Landing page: documents fall into a star, and components orbit it as an app](https://github.com/andrecorugda/star-burxt/commit/91ccf4e290c5ddd0074cc1d46deceb7d52b73470) | 2026-12-29 |
 | [**ai-openrouter-gateway**](https://github.com/andrecorugda/ai-openrouter-gateway) | [chore(deps): bump actions/checkout (#4)](https://github.com/andrecorugda/ai-openrouter-gateway/commit/395922bad2fd950f34e7a2adbb151d161bc06829) | 2026-11-07 |
 | [**synapse-app-builder**](https://github.com/andrecorugda/synapse-app-builder) | [chore(deps-dev): update pragmarx/google2fa requirement (#112)](https://github.com/andrecorugda/synapse-app-builder/commit/c1e65973f3be3c078d449ff1c192a2515621917c) | 2026-11-07 |
 <!-- activity:end -->
